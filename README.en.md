@@ -1,366 +1,153 @@
-# <div align="center">![Header](./assets/header-animated.svg)</div>
-
 <div align="center">
-
-[ [🇫🇷 Français](README.md) ]&nbsp;&nbsp;•&nbsp;&nbsp;[ 🇬🇧 **English** ]
-
-<br><br>
-
-![Doctrine](https://img.shields.io/badge/Doctrine-CORTEX-D4AF37?style=for-the-badge&logo=atom&logoColor=white)
-![Focus](https://img.shields.io/badge/Focus-Sovereign-B61E4B?style=for-the-badge&logo=rust&logoColor=white)
-![Anchoring](https://img.shields.io/badge/Anchoring-Ivory%20Coast%20%7C%20Morocco%20%7C%20France-FF8500?style=for-the-badge)
-
+  <img src="assets/banners/header-hope.svg" alt="XARkeZION — systems architect, local AI, sovereign software" width="100%">
 </div>
 
----
-
-## <div align="center">Sovereign AI infrastructure architect: from concept to operational resilience</div>
-
-<div align="center">
-
-### I do not consume the stack I am sold. I forge the one I master.
-
-</div>
-
-<br>
-
-<table align="center" width="100%">
-<tr>
-<td align="center" width="50%">
-
-# Systems Architect
-*Doctrine, autonomous cognitive units, sovereign infrastructures, CORTEX kernel*
-
-</td>
-<td align="center" width="50%">
-
-### Horology Code Craftsman
-*Surgical precision and global engineering vision*
-
-</td>
-</tr>
-</table>
-
----
-
-## 🧭 WHAT I BUILD
-
-<div align="center">
-
-CORTEX is more than a tool: it is a doctrine forged into infrastructure. Six non-negotiable laws govern a suite of specialized cognitive units. Orchestration runs within a sovereign rootless Podman enclosure, using pinned versions and zero hidden dependencies. Every deliverable stands as technical proof, never a prototype.
-
-</div>
-
-<table align="center" width="100%">
-<tr>
-<td align="center" width="25%" valign="top">
-<b>◈ VITRA</b><br><br>
-<sub>Sovereign storefront factory<br>(zero-instance deployed)</sub>
-</td>
-<td align="center" width="25%" valign="top">
-<b>🜂 [ViTRA]_∴_OSiNT</b><br><br>
-<sub>Rust, WASM, and Deno OSINT engine<br>structural, non-declarative ethical guardrails</sub>
-</td>
-<td align="center" width="25%" valign="top">
-<b>🧾 KXSIRH_Brain</b><br><br>
-<sub>Multi-tenant sovereign HRIS<br>50K+ collaborators, cognitive tri-layer</sub>
-</td>
-<td align="center" width="25%" valign="top">
-<b>⚔️ SANKORiA</b><br><br>
-<sub>Rust CLI harness<br>Autonomous Agents | ReAct Architecture | Governance</sub>
-</td>
-</tr>
-</table>
-
----
-
-## ⚖️ DOCTRINE: 6 NON-NEGOTIABLE LAWS
-
-<div align="center">
-
-| Law | Governing Principle |
-|---|---|
-| **Sovereignty** | Absolute transparency and complete auditability: rejection of black boxes. |
-| **Frugality** | Maximum performance with minimal resources: elegance through simplicity. |
-| **Rigor** | Banishing assumptions: only technical certainty serves as proof. |
-| **Materialization** | Rejecting pure theory: every cycle of reflection produces a deliverable. |
-| **Continuity** | State persistence: immediate session resumption without loss of context. |
-| **Propagation** | System integrity: any rule not wired into the infrastructure is non-existent. |
-
-</div>
-
----
-
-## 🛠️ SOVEREIGN STACK
-
-<div align="center">
-
-### Runtime & Languages: the foundation, uncompromised
-
-![Deno](https://img.shields.io/badge/Deno_2.x-000000?style=for-the-badge&logo=deno&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) ![WASM](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![ESM](https://img.shields.io/badge/ESM_Native-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-*Deno replaces Node.js. JSR takes priority over npm. Exclusive native ESM standard.*
-
----
-
-### Infrastructure: absolute control and physical hosting
-
-![Podman](https://img.shields.io/badge/Podman_Rootless-892CA0?style=for-the-badge&logo=podman&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu_24.04-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-
-*Rootless containers, pinned versions, and dedicated servers: eliminating proprietary cloud vendor lock-in.*
-
----
-
-### AI & Cognitive Orchestration
-
-![Claude](https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=anthropic&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini_Pro-4285F4?style=for-the-badge&logo=google&logoColor=white) ![o1](https://img.shields.io/badge/o1_Reasoning-00A67E?style=for-the-badge&logo=openai&logoColor=white) ![GPT_4o](https://img.shields.io/badge/GPT_4o-00A67E?style=for-the-badge&logo=openai&logoColor=white)
-
-*Proprietary models: Anthropic, Google DeepMind, OpenAI. Strategic selection based on cognitive domain.*
-
----
-
-### Local Inference & Execution
-
-![Ollama](https://img.shields.io/badge/Ollama_Local-000000?style=for-the-badge&logo=ollama&logoColor=white) ![LLaMA](https://img.shields.io/badge/LLaMA_2_3-FF6B35?style=for-the-badge&logo=meta&logoColor=white) ![Mistral](https://img.shields.io/badge/Mistral_7B-FF6B35?style=for-the-badge&logo=mistral&logoColor=white) ![Gemma](https://img.shields.io/badge/Gemma_4-4285F4?style=for-the-badge&logo=google&logoColor=white) ![Qwen](https://img.shields.io/badge/Qwen_Alibaba-FF6B35?style=for-the-badge&logo=alibaba&logoColor=white) ![Nemotron](https://img.shields.io/badge/Nemotron_NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white) ![Nomic](https://img.shields.io/badge/Nomic_Embed-191919?style=for-the-badge&logo=nomic&logoColor=white) ![vLLM](https://img.shields.io/badge/vLLM_Engine-6B46C1?style=for-the-badge&logo=python&logoColor=white)
-
-*Distributed inference on GPU. Diversified open-source models: Meta, Mistral, Google, Alibaba, NVIDIA. Guaranteed cognitive sovereignty. Zero proprietary cloud.*
-
----
-
-### Sovereign Orchestration & Protocols
-
-![CORTEX](https://img.shields.io/badge/CORTEX_LLMiX-191919?style=for-the-badge&logo=architecture&logoColor=white) ![ReAct](https://img.shields.io/badge/ReAct_Pattern-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![ATHANOR](https://img.shields.io/badge/ATHANOR_Ingestion-892CA0?style=for-the-badge&logo=database&logoColor=white) ![MCP](https://img.shields.io/badge/MCP_Protocol-6B46C1?style=for-the-badge&logo=protocol&logoColor=white) ![TOML](https://img.shields.io/badge/TOML_Config-9C4221?style=for-the-badge&logo=toml&logoColor=white)
-
-*Decentralized multi-agent orchestration. Proprietary architecture (CORTEX/ATHANOR). Agents governed by structured doctrine. Zero cloud dependency.*
-
----
-
-### Fine-Tuning & Contextual Adaptation
-
-![LoRA](https://img.shields.io/badge/LoRA_Adapters-FF6B35?style=for-the-badge&logo=pytorch&logoColor=white) ![QLoRA](https://img.shields.io/badge/QLoRA_4bit-FF6B35?style=for-the-badge&logo=pytorch&logoColor=white) ![MLX](https://img.shields.io/badge/MLX_Framework-000000?style=for-the-badge&logo=apple&logoColor=white) ![Hugging_Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![PEFT](https://img.shields.io/badge/PEFT_Library-9146FF?style=for-the-badge&logo=python&logoColor=white) ![DeepSpeed](https://img.shields.io/badge/DeepSpeed_MS-0078D4?style=for-the-badge&logo=microsoft&logoColor=white) ![Axolotl](https://img.shields.io/badge/Axolotl_Suite-FF6B35?style=for-the-badge&logo=pytorch&logoColor=white) ![Unsloth](https://img.shields.io/badge/Unsloth_Fast-6B46C1?style=for-the-badge&logo=python&logoColor=white)
-
-*Lightweight and efficient adaptation. LoRA/QLoRA for 4-bit memory reduction. PEFT for parameter-efficient training. DeepSpeed for distributed scaling. Axolotl and Unsloth for accelerated workflows. Specialization without full retraining. Maximum GPU efficiency.*
-
----
-
-### Sovereign Web: default framework rejection
-
-![HTML5](https://img.shields.io/badge/HTML5_Semantic-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS_Custom_Properties-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JS_ESM_Vanilla-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTMX](https://img.shields.io/badge/HTMX_Hypermedia-3D72D7?style=for-the-badge&logo=htmx&logoColor=white) ![Web_Components](https://img.shields.io/badge/Web_Components_Standard-29B6F6?style=for-the-badge&logo=webcomponents.org&logoColor=white) ![Alpine](https://img.shields.io/badge/Alpine.js_Lightweight-77C1D2?style=for-the-badge&logo=alpine.js&logoColor=white) ![Shoelace](https://img.shields.io/badge/Shoelace_UI-000000?style=for-the-badge&logo=web.dev&logoColor=white)
-
-*Systematic ban of Tailwind and React. Absolute priority: pure Web standards, structural minimalism, zero build dependencies. HTMX for hypermedia interactions. Web Components for native modularity. Alpine.js for lightweight reactivity. Shoelace for accessible, sovereign components.*
-
----
-
-### Motion Design & Presentation
-
-![Motion](https://img.shields.io/badge/Motion_Design-D4AF37?style=for-the-badge&logo=adobe&logoColor=white) ![OBS](https://img.shields.io/badge/Capture_%26_Editing-302E31?style=for-the-badge&logo=obsstudio&logoColor=white) ![Blender](https://img.shields.io/badge/Blender_3D-EA7600?style=for-the-badge&logo=blender&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg_Processing-007808?style=for-the-badge&logo=ffmpeg&logoColor=white) ![Manim](https://img.shields.io/badge/Manim_MathVisuals-3B82F6?style=for-the-badge&logo=python&logoColor=white) ![Graphviz](https://img.shields.io/badge/Graphviz_Diagrams-E34234?style=for-the-badge&logo=graphviz&logoColor=white) ![PlantUML](https://img.shields.io/badge/PlantUML_UML-1976D2?style=for-the-badge&logo=uml&logoColor=white)
-
-*Intelligible visualization of data, architectures, and software pipelines. Motion design for visual narratives. OBS for real-time capture and editing. Blender for 3D and complex graphics. FFmpeg for sovereign video processing. Manim for precise mathematical animations. Graphviz and PlantUML for architecture diagrams. Making systems clear for both decision-makers and technical teams.*
-
-</div>
-
----
-
-## 📊 GITHUB ACTIVITY
-
-<div align="center">
-
-<table border="0" width="100%">
-<tr>
-<td align="center" width="50%">
-<img src="https://github-readme-stats.vercel.app/api?username=subilmondesir&show_icons=true&theme=radical&title_color=D4AF37&icon_color=D71F56&text_color=FFFFFF&bg_color=1E1E1E&border_color=D71F56&border_radius=10&card_width=500" alt="GitHub Stats" width="100%"/>
-</td>
-<td align="center" width="50%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subilmondesir&layout=compact&theme=radical&title_color=D4AF37&text_color=FFFFFF&bg_color=1E1E1E&border_color=D71F56&border_radius=10&hide=html,css" alt="Top Languages" width="100%"/>
-</td>
-</tr>
-</table>
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=subilmondesir&theme=react-dark&bg_color=1E1E1E&color=D71F56&line=D4AF37&point=FFFFFF&area=true&hide_border=false&custom_title=Forge%20Activity%20-%20Horology%20Code%20Craftsman" alt="Contribution Graph" width="100%"/>
-
-<br><br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=subilmondesir&theme=radical&background=1E1E1E&stroke=D71F56&ring=D4AF37&fire=D71F56&currStreakNum=FFFFFF&sideNums=D4AF37&currStreakLabel=D4AF37&dates=FFFFFF" alt="Contribution Streak" width="100%"/>
-
-</div>
-
----
-
-## 🌍 THE MISSION
-
-<div align="center">
-
-## 🔐 Technological Sovereignty
-
-I build software and cognitive infrastructures that African and European organizations **fully own**. 
-
-The goal is to eliminate forced reliance on third parties, reject proprietary service-rental models, and refuse the import of opaque black-box technologies.
-
-**Every line of code remains fully auditable.**  
-**Every dependency represents a deliberate, sovereign choice.**
-
----
-
-<br>
-
-**Sovereign Infrastructure** × **Cognitive Architecture** × **Rust/WASM Engineering** × **Motion Craft**
-
-<br>
-
-*◆ Surgical precision. Sovereign orchestration. Every line auditable, every decision reasoned, every infrastructure owned. ◆*
-
-</div>
-
----
-
-## 🌟 CURRENTLY UNDER CONSTRUCTION
-
-<div align="center">
-
-<br>
-
-<h2 align="center">CORTEX ECOSYSTEM</h2>
-
-<p align="center">Four pillars of sovereign cognitive infrastructure</p>
-
----
-
-<table align="center" width="90%" border="0" cellpadding="10">
-<tr>
-<td width="50%" valign="top">
-<table width="100%" border="1" bordercolor="#D71F56" cellpadding="15">
-<tr>
-<td valign="top">
-<p align="left">
-<b>🜂 VITRA_∴_OSiNT</b><br><br>
-Rust & WASM search engine<br>
-Ethical control by design
-</p>
-</td>
-</tr>
-</table>
-</td>
-<td width="50%" valign="top">
-<table width="100%" border="1" bordercolor="#D71F56" cellpadding="15">
-<tr>
-<td valign="top">
-<p align="left">
-<b>◈ VITRA Studio</b><br><br>
-Scaling & replication<br>
-Autonomous digital storefronts
-</p>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<table width="100%" border="1" bordercolor="#D71F56" cellpadding="15">
-<tr>
-<td valign="top">
-<p align="left">
-<b>🧾 KXSIRH_Brain</b><br><br>
-Sovereign HRIS system<br>
-Cognitive tri-layer architecture
-</p>
-</td>
-</tr>
-</table>
-</td>
-<td width="50%" valign="top">
-<table width="100%" border="1" bordercolor="#D71F56" cellpadding="15">
-<tr>
-<td valign="top">
-<p align="left">
-<b>⚔️ SANKORiA</b><br><br>
-Rust CLI harness<br>
-Cortex-Qwen3 & GemmaTRON
-</p>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
-
----
-
-<br>
-
-</div>
-
----
-
-## 📫 CONTACT ME
-
-<div align="center">
-
-<br>
-
-### <p align="center">CONNECTIONS</p>
+<p align="center"><a href="README.md">Français</a> · <b>English</b></p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/subil-mondesir-tahou-528587352" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="40"/></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://twitter.com/xarkezion" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/X_%2F_XARkeZION-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter / X" height="40"/></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="mailto:subil.xarkezion@kxcloud-lab.com" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-D71F56?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="40"/></a>
+  <img src="assets/badges/01-rust.svg" alt="rust">
+  <img src="assets/badges/02-deno.svg" alt="deno">
+  <img src="assets/badges/03-qt-qml.svg" alt="qt-qml">
+  <img src="assets/badges/04-podman.svg" alt="podman">
+  <img src="assets/badges/05-webassembly.svg" alt="webassembly">
+  <br>
+  <img src="assets/badges/06-ia-locale.svg" alt="ia-locale">
+  <img src="assets/badges/07-documents.svg" alt="documents">
+  <img src="assets/badges/08-preuves.svg" alt="preuves">
 </p>
 
-<br>
+## Who I am
+
+I design and forge **sovereign software**: systems their owners understand, audit and control. My work runs from command-line tools to native interfaces, from document engines to local AI, from cybersecurity to working inside your environment, with one rule: **what I claim can be proven**.
+
+**Based across:** <img src="assets/icons/flags/ci.svg" height="18" alt="">&nbsp;Côte d'Ivoire · <img src="assets/icons/flags/ma.svg" height="18" alt="">&nbsp;Morocco · <img src="assets/icons/flags/fr.svg" height="18" alt="">&nbsp;France
+
+**Available for missions.** Write to me:
+
+<a href="mailto:subil.xarkezion@kxcloud-lab.com"><img src="assets/icons/contact/email.svg" alt="Email"></a>&nbsp;<a href="https://www.linkedin.com/in/subil-mondesir-tahou-528587352"><img src="assets/icons/contact/linkedin.svg" alt="LinkedIn"></a>
+
+<img src="assets/banners/divider-hope.svg" alt="" width="100%">
+
+## The workshop in numbers
+
+<img src="assets/counters/compteurs-hope.svg" alt="Workshop counters: 125 automated checks, 30 specialised agents, 26 tooled skills, 355 captured know-how entries, 36 items being upgraded, 13 reference documentation sets" width="100%">
+
+<sub>Counters measured in my workshop on 8 December 2026 by a script I rerun at every update: each one has its proof command.</sub>
+
+## What I do
+
+Four poles, thirteen domains, one stance: systems whose owner can understand, audit and take over.
+
+| Build | Produce | Secure and understand | Deliver and govern |
+|---|---|---|---|
+| Rust software<br>Native Qt/QML interfaces<br>Local AI<br>Multilingual e-commerce storefronts | Document pipeline<br>Visual and audiovisual creation | Cybersecurity<br>Container and Linux auditing<br>OSINT (open sources) and due diligence | Governed agents and workshops<br>Defining the scope of work inside the client's environment<br>Strategy, compliance and communication<br>Helping open-source projects |
+
+### Build
+
+**Rust software.** Cores, engines and tools where reliability comes first.
+- **Know-how:** deterministic engines; WebAssembly bridges; command-line tools; mutation tests, which prove the tests really see defects.
+- **Use case:** a complete typography engine (brand lettering, font export) whose output is reproducible.
+
+**Native Qt/QML interfaces.** High-end interfaces for expert operators: dense, asymmetric, readable.
+- **Know-how:** Qt 6 with a Rust core; off-screen verified rendering; instrument design (states, alerts, decisions).
+- **Use case:** a native observatory of a system's state; the interface of a security-analysis product.
+
+**Local AI.** Models that run at your place, under your control.
+- **Know-how:** llama.cpp; Ollama; resident model servers; measurement benches and documented regressions; thermal guard with circuit breaker; comparative model evaluation.
+- **Use case:** running a local model on a laptop under memory and temperature constraints, with no third-party service.
+
+**Multilingual e-commerce storefronts.** Premium, localised, replicable storefronts.
+- **Know-how:** a proven template and a seven-station method; right-to-left languages; semantic HTML and framework-free CSS; performance and accessibility.
+- **Use case:** launching a localised storefront for a new market from the template, without starting from scratch.
+
+### Produce
+
+**Document pipeline.** From a single source to finished documents.
+- **Know-how:** Markdown to PDF, HTML and DOCX; evidence-based documents (claim, source, citation); illustrated plates generated from specifications; visual identities where one colour carries one meaning; two editions of one source (internal and public) with a leak guard.
+- **Use case:** a reference manual of over thirty pages produced in one go, figures recomputed by script before printing. The banners on this page come from it ("HOPE" skin).
+
+**Visual and audiovisual creation.** A coherent identity, from lettering to animation.
+- **Know-how:** brand typography and lettering; animated vector banners and illustrations; a local image workshop; image, sound and video coordinated on a common timebase; heraldic pieces embroidered in relief.
+- **Use case:** a teaser and illustrated books made entirely with in-house engines.
+
+### Secure and understand
+
+**Cybersecurity.** Defence first; offence only under written rules of engagement.
+- **Know-how:** code and configuration audit; hardening; supervised red, blue and purple exercises; isolation proven by test (decoy files, untrusted applications confined); supply chain (licences, fingerprints, verified signatures).
+- **Use case:** taking over an untrusted workstation or container by confining it, and proving with a replayable test that what is forbidden stays invisible.
+
+**Container and Linux auditing.** See the two public tools below.
+- **Know-how:** Podman configuration audit; server hardening; read-only probes.
+
+**OSINT (open sources) and due diligence.** Verify without extrapolating.
+- **Know-how:** entity verification and mapping of connections from open sources; every piece of information is dated, sourced and tied to its origin; no identity merged without proof; legal framework and rules of engagement set before any collection.
+- **Use case:** a due diligence whose every statement is verifiable. <sub>I disclose neither tools, sources nor targets.</sub>
+
+### Deliver and govern
+
+**Governed agents and workshops.** Dozens of specialised agents with explicit permissions.
+- **Know-how:** tested guards; session memory to resume without loss; every mission captured as reusable know-how; a command-line agent harness in Rust (in development).
+- **Use case:** having several agents work on one mission without widening their powers, while keeping verifiable evidence.
+
+**Defining the scope of work inside the client's environment.** I deliver at your place, close to your teams, within a framework written before we start.
+- **In scope:** audit and diagnosis; commissioning, hardening and recovery; self-contained deliverables your team takes over; support for the handover.
+- **Out of scope:** no access to your secrets; no action without prior simulation and your explicit agreement; no hidden dependency left behind.
+- **Terms:** guided actions (simulation by default, written rollback, report filed); time-bounded commands; proof of what was done.
+- **Use case:** restoring a system on a machine you do not want to hand over: you run, I guide and I prove. <sub>An engagement mode, not a client reference.</sub>
+
+**Strategy, compliance and communication.**
+- **Know-how:** strategic framing and trade-offs (remove the superfluous before committing); legal framework (GDPR, NIS2, EU AI Act, software licences); financial modelling; narrative and positioning; every recommendation stays sourced.
+- **Use case:** choosing and justifying an architecture or a dependency through a written trade-off.
+
+**Helping open-source projects.** Reproduce a bug without breaking anything, establish its cause, write a verifiable diagnosis. See the contributions below.
+
+<img src="assets/banners/divider-hope.svg" alt="" width="100%">
+
+## The engine behind the workshop
 
 <p align="center">
-<a href="https://kxcloud-lab.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/%F0%9F%94%90_KXCloud_Lab-D4AF37?style=for-the-badge&logo=netlify&logoColor=000000&labelColor=1E1E1E" alt="KXCloud Lab Portfolio" height="44"/></a>
+  <img src="assets/banners/athanor-hope.svg" alt="ATHANOR Distro — the slow-burning furnace that transmutes years of scattered work into living knowledge" width="760">
 </p>
 
----
+Behind every deliverable of my workshop (CORTEX) runs a non-public engine: **ATHANOR**. It ingests raw material (fragmented codebases, documentation corpora, rules of conduct), consolidates it through a three-gate protocol (**inventory**, **frugality arbitration**, **idempotent emission** with a fingerprint), then files the result in a vector memory that the agents query.
 
-<table align="center" width="100%" border="0">
-<tr>
-<td border="0">
-<blockquote align="left">
-<p><b>Declaration</b></p>
-<p><strong>With the precision of a watchmaker, I forge your foundations: infrastructures you fully own, audit, and control.</strong></p>
-<p>
-<sub>Every line of code remains fully auditable.</sub><br>
-<sub>Every dependency represents a deliberate, sovereign choice.</sub>
+- **What I show:** its guarantees (nothing enters without inventory; nothing is emitted twice; every output carries a fingerprint) and its effects (session resumed without loss, captured know-how: see the counters).
+- **What I do not show:** its architecture and algorithms, which remain confidential.
+
+## Technologies
+
+<img src="assets/banners/technologies-hope.svg" alt="Technologies used: Rust, TypeScript, Python, Bash, Go; Deno 2, Qt/QML 6, WebAssembly, rootless Podman, Linux; llama.cpp, Ollama; Markdown to PDF, HTML and DOCX, semantic HTML, CSS, SVG; mutation tests, ShellCheck, replayable proofs" width="100%">
+
+<sub>I name the technologies; their configurations stay private.</sub>
+
+## My method, in five steps
+
+1. **Frame**: what we want to prove, what we refuse to touch.
+2. **Decide in writing** and remove the superfluous before committing.
+3. **Build tests first**: red, then green.
+4. **Prove**: every claim has a replayable proof; a report, even an agent's, is re-read at the source.
+5. **Capture**: every mission becomes reusable know-how, and the session resumes without loss.
+
+## Public contributions
+
+- **PhotoCraft Snap** (free photo-editing application). Diagnosis of a file-opening refusal: the package's confinement prevents reading memory limits, and the program, out of caution, then counted zero free memory. Published on the [package ticket](https://github.com/kenvandine/photocraft-snap/issues/3) on 3 December 2026, followed on 5 December by a reading of the source ([publisher's ticket](https://github.com/storytold/photocraft/issues/20746)). As of 8 December: the publisher reproduced the defect and fixed it in the program ([fix merged](https://github.com/storytold/photocraft/pull/21893), not yet in a published release); the package maintainer separately added the read permission ([#4](https://github.com/kenvandine/photocraft-snap/pull/4)), pending Snap Store review. I claim no causal link.
+
+## Public tools
+
+- [`podman-panoptic`](https://github.com/subilmondesir/podman-panoptic): security audit of Podman environments, in Go. *Version 0, being reshaped.*
+- [`phalanx`](https://github.com/subilmondesir/phalanx): hardening and auditing of Linux servers, in Bash. *Version 0, being reshaped.*
+
+<img src="assets/banners/divider-hope.svg" alt="" width="100%">
+
+## Contact
+
+<p align="center">
+  <a href="mailto:subil.xarkezion@kxcloud-lab.com"><img src="assets/icons/contact/email.svg" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/subil-mondesir-tahou-528587352"><img src="assets/icons/contact/linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://twitter.com/xarkezion"><img src="assets/icons/contact/x.svg" alt="X"></a>
+  <a href="https://kxcloud-lab.com"><img src="assets/icons/contact/site.svg" alt="kxcloud-lab.com"></a>
 </p>
-</blockquote>
-</td>
-</tr>
-</table>
 
----
-
-<p align="center">XARkeZION • Horology Code Craftsman • Sovereign Technology</p>
-
-<br>
-
-</div>
-
----
-
-<div align="center">
-
-## ✨ Signature Philosophy
-
-### *"What is not mounted does not exist. The enclosure is sovereign."*
-
-![Wave Divider](./assets/wave-divider.svg)
-
-<br>
-
-**Forged with rigor in Rust, Deno, and sovereign doctrine.**
-
-<sub>Last updated: 2026</sub>
-
-</div>
-
----
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=subilmondesir&color=D71F56&style=for-the-badge&label=PROFILE+VIEWS)
-
-</div>
+<p align="center">
+  <sub>Page updated on 8 December 2026. Every claim on this page ties back to evidence I can provide.</sub>
+</p>

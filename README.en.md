@@ -1,19 +1,22 @@
 <div align="center">
-  <img src="assets/banners/header-hope.svg" alt="XARkeZION — systems architect, local AI, sovereign software" width="100%">
+  <img src="assets/en/banners/header-hope.svg" alt="XARkeZION — systems architect, local AI, sovereign software" width="100%">
 </div>
 
-<p align="center"><a href="README.md">Français</a> · <b>English</b></p>
+<p align="center">
+  <a href="README.md"><img src="assets/icons/lang/fr.svg" alt="Français"></a>
+  <img src="assets/icons/lang/en-actif.svg" alt="English (current page)">
+</p>
 
 <p align="center">
-  <img src="assets/badges/01-rust.svg" alt="rust">
-  <img src="assets/badges/02-deno.svg" alt="deno">
-  <img src="assets/badges/03-qt-qml.svg" alt="qt-qml">
-  <img src="assets/badges/04-podman.svg" alt="podman">
-  <img src="assets/badges/05-webassembly.svg" alt="webassembly">
+  <img src="assets/en/badges/01-rust.svg" alt="Rust">
+  <img src="assets/en/badges/02-deno.svg" alt="Deno">
+  <img src="assets/en/badges/03-qt-qml.svg" alt="Qt / QML 6">
+  <img src="assets/en/badges/04-podman.svg" alt="Rootless Podman">
+  <img src="assets/en/badges/05-webassembly.svg" alt="WebAssembly with Rust">
   <br>
-  <img src="assets/badges/06-ia-locale.svg" alt="ia-locale">
-  <img src="assets/badges/07-documents.svg" alt="documents">
-  <img src="assets/badges/08-preuves.svg" alt="preuves">
+  <img src="assets/en/badges/06-ia-locale.svg" alt="Local AI: llama.cpp">
+  <img src="assets/en/badges/07-documents.svg" alt="Documents: Markdown to PDF, HTML, DOCX">
+  <img src="assets/en/badges/08-preuves.svg" alt="Replayable proofs">
 </p>
 
 ## Who I am
@@ -30,7 +33,7 @@ I design and forge **sovereign software**: systems their owners understand, audi
 
 ## The workshop in numbers
 
-<img src="assets/counters/compteurs-hope.svg" alt="Workshop counters: 125 automated checks, 30 specialised agents, 26 tooled skills, 355 captured know-how entries, 36 items being upgraded, 13 reference documentation sets" width="100%">
+<img src="assets/en/counters/compteurs-hope.svg" alt="Workshop counters: 125 automated checks, 30 specialised agents, 26 tooled skills, 358 captured know-how entries, 36 items being upgraded, 13 reference documentation sets" width="100%">
 
 <sub>Counters measured in my workshop on 8 December 2026 by a script I rerun at every update: each one has its proof command.</sub>
 
@@ -86,7 +89,7 @@ Four poles, thirteen domains, one stance: systems whose owner can understand, au
 ### Deliver and govern
 
 **Governed agents and workshops.** Dozens of specialised agents with explicit permissions.
-- **Know-how:** tested guards; session memory to resume without loss; every mission captured as reusable know-how; a command-line agent harness in Rust (in development).
+- **Know-how:** tested guards; session memory to resume without loss; every mission captured as reusable know-how; **SANKORiA**, a command-line agent harness written in Rust (in development).
 - **Use case:** having several agents work on one mission without widening their powers, while keeping verifiable evidence.
 
 **Defining the scope of work inside the client's environment.** I deliver at your place, close to your teams, within a framework written before we start.
@@ -106,17 +109,19 @@ Four poles, thirteen domains, one stance: systems whose owner can understand, au
 ## The engine behind the workshop
 
 <p align="center">
-  <img src="assets/banners/athanor-hope.svg" alt="ATHANOR Distro — the slow-burning furnace that transmutes years of scattered work into living knowledge" width="760">
+  <img src="assets/en/banners/athanor-hope.svg" alt="ATHANOR Distro — the slow-burning furnace that transmutes years of scattered work into living knowledge" width="760">
 </p>
 
 Behind every deliverable of my workshop (CORTEX) runs a non-public engine: **ATHANOR**. It ingests raw material (fragmented codebases, documentation corpora, rules of conduct), consolidates it through a three-gate protocol (**inventory**, **frugality arbitration**, **idempotent emission** with a fingerprint), then files the result in a vector memory that the agents query.
+
+**ATHANOR Distro** is its distributable edition: a dedicated version for organizations that want to integrate it into their own infrastructure (in preparation).
 
 - **What I show:** its guarantees (nothing enters without inventory; nothing is emitted twice; every output carries a fingerprint) and its effects (session resumed without loss, captured know-how: see the counters).
 - **What I do not show:** its architecture and algorithms, which remain confidential.
 
 ## Technologies
 
-<img src="assets/banners/technologies-hope.svg" alt="Technologies used: Rust, TypeScript, Python, Bash, Go; Deno 2, Qt/QML 6, WebAssembly, rootless Podman, Linux; llama.cpp, Ollama; Markdown to PDF, HTML and DOCX, semantic HTML, CSS, SVG; mutation tests, ShellCheck, replayable proofs" width="100%">
+<img src="assets/en/banners/technologies-hope.svg" alt="Technologies used: Rust, TypeScript, Python, Bash, Go; Deno 2, Qt/QML 6, WebAssembly, rootless Podman, Linux; llama.cpp, Ollama; Markdown to PDF, HTML and DOCX, semantic HTML, CSS, SVG; mutation tests, ShellCheck, replayable proofs" width="100%">
 
 <sub>I name the technologies; their configurations stay private.</sub>
 

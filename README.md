@@ -2,7 +2,10 @@
   <img src="assets/banners/header-hope.svg" alt="XARkeZION — architecte de systèmes, IA locale, logiciels souverains" width="100%">
 </div>
 
-<p align="center"><b>Français</b> · <a href="README.en.md">English</a></p>
+<p align="center">
+  <img src="assets/icons/lang/fr-actif.svg" alt="Français (page actuelle)">
+  <a href="README.en.md"><img src="assets/icons/lang/en.svg" alt="English"></a>
+</p>
 
 <p align="center">
   <img src="assets/badges/01-rust.svg" alt="rust">
@@ -30,7 +33,7 @@ Je conçois et je forge des **logiciels souverains** : des systèmes que leurs p
 
 ## L'atelier en chiffres
 
-<img src="assets/counters/compteurs-hope.svg" alt="Compteurs de l'atelier : 125 étapes de contrôle automatisées, 30 agents spécialisés, 26 compétences outillées, 355 savoir-faire capitalisés, 36 éléments en montée en gamme, 13 dossiers documentaires de référence" width="100%">
+<img src="assets/counters/compteurs-hope.svg" alt="Compteurs de l'atelier : 125 étapes de contrôle automatisées, 30 agents spécialisés, 26 compétences outillées, 358 savoir-faire capitalisés, 36 éléments en montée en gamme, 13 dossiers documentaires de référence" width="100%">
 
 <sub>Compteurs mesurés dans mon atelier le 8 décembre 2026 par un script que je rejoue à chaque mise à jour : chacun a sa commande de preuve.</sub>
 
@@ -86,7 +89,7 @@ Quatre pôles, treize domaines, un même parti pris : des systèmes que leur pro
 ### Livrer et gouverner
 
 **Agents et ateliers gouvernés.** Plusieurs dizaines d'agents spécialisés, aux permissions explicites.
-- **Savoir-faire :** gardes testées ; mémoire de session pour reprendre sans perte ; capitalisation de chaque mission en savoir-faire réutilisable ; un harnais d'agents en ligne de commande en Rust (en développement).
+- **Savoir-faire :** gardes testées ; mémoire de session pour reprendre sans perte ; capitalisation de chaque mission en savoir-faire réutilisable ; **SANKORiA**, un harnais d'agents en ligne de commande, écrit en Rust (en développement).
 - **Cas d'usage :** faire travailler plusieurs agents sur une même mission sans élargir leurs pouvoirs, en gardant des preuves vérifiables.
 
 **La définition du champ d'intervention en environnement client.** Je livre chez vous, au plus près de vos équipes, dans un cadre écrit avant de commencer.
@@ -110,6 +113,8 @@ Quatre pôles, treize domaines, un même parti pris : des systèmes que leur pro
 </p>
 
 Derrière chaque réalisation de mon atelier (CORTEX) opère un moteur non public : **ATHANOR**. Il ingère la matière brute (bases de code fragmentées, corpus documentaires, règles de conduite), la consolide selon un protocole en trois portes (**inventaire**, **arbitrage de frugalité**, **émission idempotente** avec empreinte), puis dépose le résultat dans une mémoire vectorielle que les agents interrogent.
+
+**ATHANOR Distro** est sa déclinaison à distribuer : une version dédiée, destinée aux organisations qui souhaitent l'intégrer à leur propre infrastructure (en préparation).
 
 - **Ce que je montre :** ses garanties (rien n'entre sans inventaire ; rien n'est émis deux fois ; chaque sortie porte une empreinte) et ses effets (reprise de session sans perte, savoir-faire capitalisés : voir les compteurs).
 - **Ce que je ne montre pas :** son architecture et ses algorithmes, qui demeurent confidentiels.

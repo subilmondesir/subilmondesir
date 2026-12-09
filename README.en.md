@@ -139,8 +139,9 @@ Behind every deliverable of my workshop (CORTEX) runs a non-public engine: **ATH
 
 ## Public tools
 
-- [`podman-panoptic`](https://github.com/subilmondesir/podman-panoptic): security audit of Podman environments, in Go. *Version 0, being reshaped.*
-- [`phalanx`](https://github.com/subilmondesir/phalanx): hardening and auditing of Linux servers, in Bash. *Version 0, being reshaped.*
+- [`phalanx`](https://github.com/subilmondesir/phalanx): hardening and auditing of Linux servers, in Bash (SSH, firewall, automatic rollback if access is lost). *Version 0.1.0, experimental.* Nine tests run on a disposable virtual machine, with a real kernel and a real `sshd`: all green, **on Ubuntu 24.04 only**. That bench exposed two defects (a rollback that did nothing, a connection limiter that locked the operator out), fixed and then replayed. Other distributions, IPv6 and upstream firewalls: not tested.
+- [`TXUR`](https://github.com/subilmondesir/TXUR): read-only security audit of Podman environments, in Go. *Repository created; the code will be added there once the solution is ready.*
+- [`RIMWALL`](https://github.com/subilmondesir/RIMWALL): a read-only confinement probe, in Rust: tells which enclosure (Snap, Flatpak, container, AppArmor, SELinux) surrounds a process and which cgroup measurements are reliable, unreadable, absent or wrong inside it; command line, MCP and A2A. *Version 0.1.0. Tried live on a disposable virtual machine (a real strict Snap, rootless Podman, hybrid cgroup); Flatpak and pure cgroup v1 are not.*
 
 <img src="assets/banners/divider-hope.svg" alt="" width="100%">
 

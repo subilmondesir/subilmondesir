@@ -139,8 +139,9 @@ Derrière chaque réalisation de mon atelier (CORTEX) opère un moteur non publi
 
 ## Outils publics
 
-- [`podman-panoptic`](https://github.com/subilmondesir/podman-panoptic) : audit de sécurité d'environnements Podman, en Go. *Version 0, remise en forme en cours.*
-- [`phalanx`](https://github.com/subilmondesir/phalanx) : durcissement et audit de serveurs Linux, en Bash. *Version 0, remise en forme en cours.*
+- [`phalanx`](https://github.com/subilmondesir/phalanx) : durcissement et audit de serveurs Linux, en Bash (SSH, pare-feu, retour arrière automatique si l'accès se perd). *Version 0.1.0, expérimentale.* Neuf épreuves menées sur une machine virtuelle jetable, avec un vrai noyau et un vrai `sshd` : toutes vertes, **sur Ubuntu 24.04 seulement**. Ce banc a mis au jour deux défauts (un retour arrière sans effet, un limiteur de connexions qui enfermait dehors), corrigés puis rejoués. Autres distributions, IPv6 et pare-feu amont : non éprouvés.
+- [`TXUR`](https://github.com/subilmondesir/TXUR) : audit de sécurité d'environnements Podman, en lecture seule, en Go. *Dépôt créé ; le code y sera versé une fois la solution prête.*
+- [`RIMWALL`](https://github.com/subilmondesir/RIMWALL) : sonde de confinement en lecture seule, en Rust : dit quelle enceinte (Snap, Flatpak, conteneur, AppArmor, SELinux) entoure un processus et quelles mesures cgroup y sont fiables, illisibles, absentes ou fausses ; en ligne de commande, MCP et A2A. *Version 0.1.0. Éprouvée en direct sur une machine virtuelle jetable (un vrai Snap strict, Podman rootless, cgroup hybride) ; Flatpak et cgroup v1 pur ne le sont pas.*
 
 <img src="assets/banners/divider-hope.svg" alt="" width="100%">
 
